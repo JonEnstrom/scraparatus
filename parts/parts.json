@@ -1,0 +1,57 @@
+{
+    "models": [
+        { "file": "green_multi_hull.glb", "name": "Green Multi Hull", "category": "hull", "mass": 20.0, "friction": 0.5, "description": "Green Multi Hull" },
+        { "file": "teal_strut.glb", "name": "Teal Hull", "category": "hull", "mass": 3.0, "friction": 0.5, "description": "Teal strut." },
+        { "file": "orange_elbow.glb", "name": "Orange Hull", "category": "hull", "mass": 3.0, "friction": 0.5, "shape": "convex", "description": "Orange elbow." },
+        { "file": "purple_90.glb", "name": "Purple 90 Connector", "category": "hull", "mass": 1.0, "friction": 0.5, "description": "Purple 90 degree connector." },
+        { "file": "curved_squaretube.glb", "name": "Curved Square Tube", "category": "hull", "mass": 2.0, "friction": 0.5, "shape": "convex", "description": "Curved hull strut connector." },
+        { "file": "red_hull_tube.glb", "name": "Red Hull Tube", "category": "hull", "mass": 2.0, "friction": 0.5, "description": "Red hull tube." },
+        { "file": "yellow_hull_capsule.glb", "name": "Yellow Hull Capsule", "category": "hull", "mass": 2.0, "friction": 0.5, "description": "Yellow hull capsule." },
+        { "file": "hull_cube.glb", "name": "Hull Cube", "category": "hull", "mass": 10.0, "friction": 0.5, "description": "A solid, versatile block for core structural integrity." },
+        { "file": "hull_primitives_2.glb", "name": "Large Strut", "category": "hull", "mass": 10.0, "friction": 0.5, "description": "Angled plating perfect for aerodynamic noses or sloped armor." },
+        { "file": "hull3.glb", "name": "Streamlined Stut", "category": "hull", "mass": 10.0, "friction": 0.5, "description": "High-performance aerodynamic hull for high-speed interceptors." },
+        { "file": "hexagon_strut.glb", "name": "Hexagon Hull", "category": "hull", "mass": 10.0, "friction": 0.5, "description": "Dense reinforced block for heavy-duty industrial vehicles." },
+        { "file": "wheel.glb", "name": "Wheel", "category": "wheels", "mass": 2.0, "friction": 12.0, "shape": "cylinder", "description": "Wheel" },
+        { "file": "skid1.glb", "name": "Landing Skid", "category": "landing_skid", "mass": 3.0, "friction": 0.2, "description": "Landing Skid." },
+        { "file": "skid2.glb", "name": "Landing Skid 2", "category": "landing_skid", "mass": 3.0, "friction": 0.2, "description": "Landing Skid 2." },
+        { "file": "45block.glb", "name": "Angled Block", "category": "hull", "mass": 15.0, "friction": 0.9, "description": "Angled Hull Cube" },
+        { "file": "thruster2.glb", "name": "Ion Thruster", "category": "thruster", "mass": 5.0, "friction": 0.5, "maxThrust": 500.0, "thrust": 250.0, "description": "Efficient electric propulsion for steady atmospheric flight." },
+        { "file": "thruster3.glb", "name": "Plasma Thruster", "category": "thruster", "mass": 5.0, "friction": 0.5, "maxThrust": 1000.0, "thrust": 500.0, "description": "High-output plasma drive for rapid acceleration and heavy lift." },
+        { "file": "fueltank1.glb", "name": "Small Fuel Tank", "category": "fuel_tank", "containerMass": 1.0, "fuelMass": 5.0, "mass": 6.0, "friction": 0.5, "description": "Compact fuel storage for light scouts and short-range craft." },
+        { "file": "fueltank2.glb", "name": "Medium Fuel Tank", "category": "fuel_tank", "containerMass": 1.0, "fuelMass": 10.0, "mass": 11.0, "friction": 0.5, "description": "Standard capacity tank providing a balanced weight-to-fuel ratio." },
+        { "file": "fueltank3.glb", "name": "Large Fuel Tank", "category": "fuel_tank", "containerMass": 1.0, "fuelMass": 15.0, "mass": 16.0, "friction": 0.5, "description": "High-capacity reservoir for long-range exploration and heavy haulers." },
+        {
+            "file": "motor.glb",
+            "name": "Motor",
+            "category": "motors",
+            "mass": 5.0,
+            "friction": 0.5,
+            "preserveHierarchy": true,
+            "isCompound": true,
+            "speed": 10.0,
+            "torque": 25.0,
+            "description": "A motorized joint. Assign a keybind to rotate attached parts."
+        },
+        { 
+            "files": ["shock_body.glb", "shock_bottom.glb"], 
+            "name": "Shock Absorber", 
+            "category": "suspension", 
+            "mass": 5.0, 
+            "friction": 0.5,
+            "stiffness": 5000.0, 
+            "damping": 200.0, 
+            "linearLimits": { "y": [-0.25, 0.37] },
+            "description": "Vertical suspension unit. Compresses under load." 
+        },
+        { 
+            "files": ["socket.glb", "ball.glb"], 
+            "name": "Ball & Socket Joint", 
+            "category": "Ball & Socket", 
+            "mass": 2.0, 
+            "friction": 0.5,
+            "stiffness": 100.0, 
+            "damping": 15.0, 
+            "description": "Multi-axis articulation point. Customize rotational limits in the details panel (1° - 30°)." 
+        }
+    ]
+}

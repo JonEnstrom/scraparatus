@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "test1232",
+  "createdAt": "2025-12-28T20:20:47.787Z",
+  "parts": [
+    {
+      "id": 0,
+      "partName": "fortyfive_Cube_0",
+      "position": {
+        "x": 0.5033266943979,
+        "y": 1.999995231628418,
+        "z": 0.8018499720637489
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": true,
+      "connections": []
+    }
+  ]
+}

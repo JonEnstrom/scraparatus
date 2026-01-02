@@ -1,0 +1,1583 @@
+{
+  "version": 1,
+  "name": "car1",
+  "createdAt": "2025-12-31T18:43:06.872Z",
+  "parts": [
+    {
+      "id": 0,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -1.7403274834950562,
+        "y": 3.3189193291520875,
+        "z": -0.0366250690690606
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": true,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 1,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 8,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 9,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": -1.7403274834950562,
+        "y": 3.5539193266520868,
+        "z": -0.03660006906931061
+      },
+      "quaternion": {
+        "x": 0.00009999999949994454,
+        "y": 0,
+        "z": 0,
+        "w": 0.999999995
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 1,
+      "torque": 20,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "a",
+      "keybindCW": "d",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 2,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": -1.750074467074526,
+        "y": 3.8449279888916057,
+        "z": -0.28653197482097
+      },
+      "quaternion": {
+        "x": 0.5240101803364283,
+        "y": -0.4747926215667169,
+        "z": -0.4749350807226539,
+        "w": 0.5238530008585942
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 4,
+          "toPartId": 1,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 3,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": -1.7500744670745254,
+        "y": 3.8437279886275033,
+        "z": 3.713468798853305
+      },
+      "quaternion": {
+        "x": 0.48047867845102715,
+        "y": -0.5187983058282387,
+        "z": 0.5186426896782642,
+        "w": -0.4806228436799474
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 2,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 4,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": -1.7549333527022664,
+        "y": 3.619681010405198,
+        "z": 3.463414073508546
+      },
+      "quaternion": {
+        "x": -0.000002181644577958254,
+        "y": -0.00009999404985661098,
+        "z": 0.99994049856588,
+        "w": -0.01090822278144699
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 1,
+      "torque": 20,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "d",
+      "keybindCW": "a",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 3,
+          "toSocketIndex": 4
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 5,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -1.7483458102664236,
+        "y": 3.3177818601884588,
+        "z": 3.463353700864165
+      },
+      "quaternion": {
+        "x": -0.01090822278144699,
+        "y": 0.99994049856588,
+        "z": 0.00009999404985655547,
+        "w": 0.0000021816445779565194
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 4,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 6,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 7,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": -0.7885742697781217,
+        "y": 3.3387244013245794,
+        "z": 3.463359983626673
+      },
+      "quaternion": {
+        "x": 0.4945672257394337,
+        "y": 0.5054732668763028,
+        "z": -0.4944650500449993,
+        "w": 0.5053754544710242
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 4000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 5,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 10,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": -2.7081173507547254,
+        "y": 3.2968393190523373,
+        "z": 3.463347418101657
+      },
+      "quaternion": {
+        "x": -0.5054732668763027,
+        "y": 0.49456722573943374,
+        "z": -0.5053754544710242,
+        "w": -0.4944650500449992
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 4000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 5,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 13,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": -2.700327483495056,
+        "y": 3.3189193291520875,
+        "z": -0.0366250690690606
+      },
+      "quaternion": {
+        "x": 0.5000000000000001,
+        "y": -0.49999999999999994,
+        "z": 0.49999999999999994,
+        "w": 0.5
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 4000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 12,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": -0.7803274834950562,
+        "y": 3.3189193291520875,
+        "z": -0.0366250690690606
+      },
+      "quaternion": {
+        "x": 0.5000000000000001,
+        "y": 0.49999999999999994,
+        "z": -0.49999999999999994,
+        "w": 0.5
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 4000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 11,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -0.5886218655097255,
+        "y": 3.343087430727938,
+        "z": 3.463361292535529
+      },
+      "quaternion": {
+        "x": 0.49459249389385346,
+        "y": 0.5054485429920517,
+        "z": -0.49449032309016705,
+        "w": 0.5053507254781106
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 6,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 16,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -0.5803274834950563,
+        "y": 3.3189193291520875,
+        "z": -0.03662506906906056
+      },
+      "quaternion": {
+        "x": 0.5000249993749063,
+        "y": 0.4999749993750937,
+        "z": -0.5000249993749062,
+        "w": 0.49997499937509376
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 9,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 17,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -2.9003274834950563,
+        "y": 3.3189193291520875,
+        "z": -0.03662506906906056
+      },
+      "quaternion": {
+        "x": 0.5000249993749063,
+        "y": -0.4999749993750937,
+        "z": 0.5000249993749062,
+        "w": 0.49997499937509376
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 8,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 14,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -2.9080697550231216,
+        "y": 3.2924762896489788,
+        "z": 3.463346109192801
+      },
+      "quaternion": {
+        "x": -0.5054979894968706,
+        "y": 0.4945419563485959,
+        "z": -0.5054001822004991,
+        "w": -0.4944397757636689
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 7,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 15,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": -4.225327757972349,
+        "y": 3.318761829124765,
+        "z": -0.03662506906906036
+      },
+      "quaternion": {
+        "x": 0.5000749943744687,
+        "y": -0.4999249943755313,
+        "z": 0.5000749943744687,
+        "w": 0.4999249943755313
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "w",
+      "keybindCW": "s",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 12,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 18,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": -4.232751271826831,
+        "y": 3.2634137513214374,
+        "z": 3.463337406181074
+      },
+      "quaternion": {
+        "x": -0.5055474309467098,
+        "y": 0.4944914138579188,
+        "z": -0.5054496338688858,
+        "w": -0.4943892234927731
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "w",
+      "keybindCW": "s",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 13,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 19,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": 0.7360665230667613,
+        "y": 3.3718350439704214,
+        "z": 3.4633699325697345
+      },
+      "quaternion": {
+        "x": 0.49464302649318614,
+        "y": 0.5053990914327472,
+        "z": -0.4945408654717619,
+        "w": 0.505301263702215
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "s",
+      "keybindCW": "w",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 10,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 20,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": 0.7446727909822365,
+        "y": 3.318761829124765,
+        "z": -0.03662506906906036
+      },
+      "quaternion": {
+        "x": 0.5000749943744687,
+        "y": 0.4999249943755313,
+        "z": -0.5000749943744687,
+        "w": 0.4999249943755313
+      },
+      "keybind": null,
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": "bidirectional",
+      "motorDirection": null,
+      "keybindCCW": "s",
+      "keybindCW": "w",
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 11,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 21,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -4.417298768244061,
+        "y": 3.3187042378201483,
+        "z": -0.03662506906906036
+      },
+      "quaternion": {
+        "x": 0.5001249843732813,
+        "y": -0.49987498437671896,
+        "z": 0.5001249843732813,
+        "w": 0.49987498437671896
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 14,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 24,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": -4.424675340732312,
+        "y": 3.2591682979114336,
+        "z": 3.463336138304148
+      },
+      "quaternion": {
+        "x": -0.5055968673410747,
+        "y": 0.49444086642232765,
+        "z": -0.5054990804827761,
+        "w": -0.4943386662779851
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 15,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 25,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": 0.9279931046978981,
+        "y": 3.375965342184496,
+        "z": 3.463371177418362
+      },
+      "quaternion": {
+        "x": 0.4946935541460885,
+        "y": 0.5053496348194518,
+        "z": -0.4945914029079481,
+        "w": 0.5052517968733067
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 16,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 23,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "partName": "teal_strut_Plane_0",
+      "position": {
+        "x": 0.9366438012539487,
+        "y": 3.3187042378201483,
+        "z": -0.03662506906906036
+      },
+      "quaternion": {
+        "x": 0.5001249843732813,
+        "y": 0.49987498437671896,
+        "z": -0.5001249843732813,
+        "w": 0.49987498437671896
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 17,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 22,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "partName": "wheel_texture_pbr_v128_0",
+      "position": {
+        "x": 2.3294249039850548,
+        "y": 3.3179885691106255,
+        "z": -0.03662506906906044
+      },
+      "quaternion": {
+        "x": 0.7071067493667427,
+        "y": -0.00021213203046672847,
+        "z": -0.7071067493667427,
+        "w": -0.00021213203046672847
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 21,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "partName": "wheel_texture_pbr_v128_0",
+      "position": {
+        "x": 2.32045836767,
+        "y": 3.405633568321447,
+        "z": 3.4633801494533136
+      },
+      "quaternion": {
+        "x": 0.7070685109281918,
+        "y": 0.0075718654743972425,
+        "z": -0.707065468040862,
+        "w": 0.007430451613703802
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 20,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "partName": "wheel_texture_pbr_v128_0",
+      "position": {
+        "x": -5.810079870975167,
+        "y": 3.3179885691106255,
+        "z": -0.03662506906906044
+      },
+      "quaternion": {
+        "x": 0.7071067493667427,
+        "y": 0.00021213203046672847,
+        "z": 0.7071067493667427,
+        "w": -0.00021213203046672847
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 18,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "partName": "wheel_texture_pbr_v128_0",
+      "position": {
+        "x": -5.817109378866938,
+        "y": 3.2280690750118057,
+        "z": 3.4633268801039034
+      },
+      "quaternion": {
+        "x": -0.7070607976500853,
+        "y": -0.00785469135591056,
+        "z": -0.7070639253851787,
+        "w": 0.00799610336541724
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "activationMode": "hold",
+      "motorOperationMode": null,
+      "motorDirection": null,
+      "keybindCCW": null,
+      "keybindCW": null,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 19,
+          "toSocketIndex": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "rounds": [
+    {
+      "name": "Basic Training",
+      "buildId": "FlightTraining/training1",
+      "goal": {
+        "position": {
+          "x": -1.6953147578751935,
+          "y": -0.48310658603271506,
+          "z": -38.74669296558009
+        },
+        "size": {
+          "x": 16.176240523445994,
+          "y": 16.176240523445994,
+          "z": 16.176240523445994
+        }
+      },
+      "description": "Test"
+    },
+    {
+      "name": "Turning",
+      "buildId": "FlightTraining/training2",
+      "goal": {
+        "position": {
+          "x": -31.799859488920188,
+          "y": -2.8081188270812127,
+          "z": -31.86966523319252
+        },
+        "size": {
+          "x": 20,
+          "y": 20,
+          "z": 20
+        }
+      }
+    }
+  ]
+}

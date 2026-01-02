@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "name": "training1",
+  "createdAt": "2025-12-28T21:26:53.272Z",
+  "parts": [
+    {
+      "id": 0,
+      "partName": "hull_cube_Cube_0",
+      "position": {
+        "x": 0.09443282287872634,
+        "y": 2.009993718377243,
+        "z": 0.8670476254369821
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": true,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 1,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 2,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "partName": "thruster2_material001_0",
+      "position": {
+        "x": 0.09443282287872634,
+        "y": 3.009993718377243,
+        "z": 1.867047625436982
+      },
+      "quaternion": {
+        "x": -5.364477567520634e-12,
+        "y": 1.51476810349003e-7,
+        "z": -0.9999999999999886,
+        "w": 8.125939511168134e-19
+      },
+      "keybind": "w",
+      "thrust": 300,
+      "stiffness": 50,
+      "damping": 15,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "partName": "fueltank2_texture_pbr_v128_0",
+      "position": {
+        "x": 0.09443282287872634,
+        "y": 4.300570711343456,
+        "z": 0.8670766831362787
+      },
+      "quaternion": {
+        "x": 0,
+        "y": -0.7070714249637373,
+        "z": -0.7071421356415908,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 0,
+          "toSocketIndex": 0
+        }
+      ]
+    }
+  ]
+}

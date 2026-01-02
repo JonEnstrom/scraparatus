@@ -1,0 +1,5541 @@
+{
+  "version": 1,
+  "name": "test2",
+  "createdAt": "2025-12-30T23:09:11.480Z",
+  "parts": [
+    {
+      "id": 0,
+      "partName": "green_multi_hull_Cube_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142968,
+        "z": 1.5162432198995837
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": true,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 1,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 2,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 3,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 4,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 49,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142968,
+        "z": 2.5162432198995837
+      },
+      "quaternion": {
+        "x": 0.7071067811865476,
+        "y": 0,
+        "z": 0,
+        "w": 0.7071067811865475
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 15000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 8,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": 3.085120339556032,
+        "y": 6.258058507142968,
+        "z": 1.5162432198995837
+      },
+      "quaternion": {
+        "x": 0.5000000000000001,
+        "y": 0.49999999999999994,
+        "z": -0.49999999999999994,
+        "w": 0.5
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 15000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 5
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 7,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142968,
+        "z": 0.5162432198995832
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0.7071067811865475,
+        "z": -0.7071067811865476,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 15000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 4
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 6,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "partName": "socket_Root_0",
+      "position": {
+        "x": 1.0851203395560316,
+        "y": 6.258058507142968,
+        "z": 1.5162432198995837
+      },
+      "quaternion": {
+        "x": 0.5000000000000001,
+        "y": -0.49999999999999994,
+        "z": 0.49999999999999994,
+        "w": 0.5
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 15000,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 3
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 5,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": -1.1148801372811266,
+        "y": 6.258058507142968,
+        "z": 1.516243219899584
+      },
+      "quaternion": {
+        "x": 0.4777144171082609,
+        "y": 0.4777144171082608,
+        "z": 0.5213338044735969,
+        "w": -0.5213338044735969
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 4,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 11,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142966,
+        "z": -1.6837572569375745
+      },
+      "quaternion": {
+        "x": 0.030843564597231893,
+        "y": -0.7064337722128922,
+        "z": -0.706433772212892,
+        "w": 0.030843564597231903
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 3,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 10,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 5.28512081639319,
+        "y": 6.258058507142966,
+        "z": 1.5162432198995839
+      },
+      "quaternion": {
+        "x": 0.5213338044735969,
+        "y": -0.5213338044735968,
+        "z": -0.47771441710826085,
+        "w": -0.4777144171082609
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 2,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 9,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142966,
+        "z": 4.716243696736742
+      },
+      "quaternion": {
+        "x": 0.706433772212892,
+        "y": -0.030843564597231903,
+        "z": 0.030843564597231893,
+        "w": -0.7064337722128922
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 1,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 12,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 7.285121293230349,
+        "y": 6.258058507142968,
+        "z": 1.516243219899584
+      },
+      "quaternion": {
+        "x": -0.521333804473597,
+        "y": 0.5213338044735968,
+        "z": 0.4777144171082609,
+        "w": 0.4777144171082608
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 7,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 34,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 69,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 70,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 6,
+          "toPartId": 75,
+          "toSocketIndex": 3
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 76,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142966,
+        "z": -3.6837577337747325
+      },
+      "quaternion": {
+        "x": -0.03084356459723189,
+        "y": 0.706433772212892,
+        "z": 0.7064337722128922,
+        "w": -0.030843564597231907
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 6,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 13,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 71,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 72,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 77,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 6,
+          "toPartId": 82,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": -3.1148806141182845,
+        "y": 6.258058507142968,
+        "z": 1.5162432198995845
+      },
+      "quaternion": {
+        "x": -0.477714417108261,
+        "y": -0.4777144171082607,
+        "z": -0.521333804473597,
+        "w": 0.5213338044735968
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 5,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 14,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 73,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 74,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 78,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 6,
+          "toPartId": 81,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.258058507142966,
+        "z": 6.7162441735739
+      },
+      "quaternion": {
+        "x": -0.7064337722128922,
+        "y": 0.030843564597231907,
+        "z": -0.030843564597231893,
+        "w": 0.706433772212892
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 8,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 15,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 67,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 68,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 79,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 6,
+          "toPartId": 80,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.2580695071429115,
+        "z": -3.7937577332247323
+      },
+      "quaternion": {
+        "x": -1.472035276259812e-17,
+        "y": -0.7070714249637372,
+        "z": -0.7071421356415909,
+        "w": 1.4718880800923624e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 10,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 20,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 9,
+          "toPartId": 21,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -3.2248806135682844,
+        "y": 6.258069507142913,
+        "z": 1.5162432198995845
+      },
+      "quaternion": {
+        "x": 0.5000249993749064,
+        "y": 0.49997499937509343,
+        "z": 0.5000249993749064,
+        "w": -0.49997499937509365
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 11,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 16,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 9,
+          "toPartId": 17,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 6.2580695071429115,
+        "z": 6.8262441730239
+      },
+      "quaternion": {
+        "x": 0.7071421356415909,
+        "y": -1.471912612786937e-17,
+        "z": -9.813813835344495e-18,
+        "w": -0.7070714249637372
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 12,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 22,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 9,
+          "toPartId": 23,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": -3.224891106628724,
+        "y": 6.153138902896199,
+        "z": 3.856233532868712
+      },
+      "quaternion": {
+        "x": -0.0012340851469103131,
+        "y": 0.0012342082375817508,
+        "z": -0.7070702551856752,
+        "w": -0.707141151394501
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 14,
+          "toSocketIndex": 8
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 18,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": -3.2248915687014272,
+        "y": 6.148518175723236,
+        "z": -0.8337470323528798
+      },
+      "quaternion": {
+        "x": -0.5008468584184647,
+        "y": 0.5008969456085414,
+        "z": 0.4991016173211664,
+        "w": 0.4991515299784066
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 14,
+          "toSocketIndex": 9
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 19,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -3.2250625641035993,
+        "y": 4.5527646842470695,
+        "z": 3.9606477602781993
+      },
+      "quaternion": {
+        "x": -0.49917671765380844,
+        "y": -0.5008718436778918,
+        "z": 0.4990764122346587,
+        "w": 0.5008719751733574
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 16,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 31,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -3.2250616350080596,
+        "y": 4.558143895850574,
+        "z": -0.9381962258778394
+      },
+      "quaternion": {
+        "x": 0.4990764120055553,
+        "y": -0.5008718439069721,
+        "z": -0.499176717882912,
+        "w": 0.500871974944231
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 17,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 30,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": -0.25486997341309503,
+        "y": 6.153138902896197,
+        "z": -3.7937682262851724
+      },
+      "quaternion": {
+        "x": -0.4991015422411518,
+        "y": -0.5008970204213049,
+        "z": 0.5008468021930355,
+        "w": 0.49915158639292434
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 13,
+          "toSocketIndex": 8
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 27,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": 4.435110591808497,
+        "y": 6.148518175723234,
+        "z": -3.7937686883578743
+      },
+      "quaternion": {
+        "x": 0.7070703480326452,
+        "y": -0.001234195228057236,
+        "z": 0.0012340718147052902,
+        "w": -0.7071410586028004
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 13,
+          "toSocketIndex": 9
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 26,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": 4.425110652525159,
+        "y": 6.153138902896197,
+        "z": 6.82625466608434
+      },
+      "quaternion": {
+        "x": -0.5008468021930353,
+        "y": -0.4991515863929244,
+        "z": -0.4991015422411518,
+        "w": -0.5008970204213049
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 15,
+          "toSocketIndex": 8
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 25,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": -0.2648699126964329,
+        "y": 6.148518175723234,
+        "z": 6.826255128157043
+      },
+      "quaternion": {
+        "x": -0.0012340718147052902,
+        "y": 0.7071410586028004,
+        "z": 0.7070703480326452,
+        "w": -0.001234195228057231
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 15,
+          "toSocketIndex": 9
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 24,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -0.3693191062213917,
+        "y": 4.558143895850572,
+        "z": 6.826425194463675
+      },
+      "quaternion": {
+        "x": -0.00007092696607147175,
+        "y": 9.265733436070178e-8,
+        "z": -0.7058715574848307,
+        "w": 0.7083398473213943
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 23,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 32,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 4.529524879934647,
+        "y": 4.552764684247068,
+        "z": 6.826426123559215
+      },
+      "quaternion": {
+        "x": -0.00007092664207047905,
+        "y": 9.29813353534037e-8,
+        "z": 0.7058715574848307,
+        "w": 0.7083398473214266
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 22,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 33,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 4.539559785333456,
+        "y": 4.558143895850572,
+        "z": -3.7939387546645063
+      },
+      "quaternion": {
+        "x": -0.7058715574848307,
+        "y": 0.7083398473213943,
+        "z": 0.00007092696607147175,
+        "w": -9.265733430519063e-8
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 21,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 29,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -0.35928420082258306,
+        "y": 4.552764684247066,
+        "z": -3.793939683760047
+      },
+      "quaternion": {
+        "x": 0.7058715574848307,
+        "y": 0.7083398473214267,
+        "z": 0.00007092664207042354,
+        "w": -9.298133529789254e-8
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 20,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 28,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": -0.35593313970143614,
+        "y": 3.5927705378456247,
+        "z": -3.7940359352064923
+      },
+      "quaternion": {
+        "x": 0.001198635106595236,
+        "y": -0.7070702855727611,
+        "z": -0.0012696547300010685,
+        "w": -0.7071411192334962
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 27,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 46,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": 4.536208724212309,
+        "y": 3.5981497494238983,
+        "z": -3.7940347540791493
+      },
+      "quaternion": {
+        "x": -0.0011987277639132765,
+        "y": -0.7070701925914096,
+        "z": -0.0012695620726504986,
+        "w": 0.7071412122148153
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 26,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 45,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": -3.2251576344227026,
+        "y": 3.598149749423898,
+        "z": -0.9348451647566924
+      },
+      "quaternion": {
+        "x": 0.0017453444813679275,
+        "y": -0.000050218457307736,
+        "z": 0.00005008742004898675,
+        "w": -0.9999984743698352
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 19,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 47,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": -3.225158815550045,
+        "y": 3.59277053784563,
+        "z": 3.957296699157052
+      },
+      "quaternion": {
+        "x": 0.00005021845730769673,
+        "y": 0.999998474369858,
+        "z": 0.0017453444813911867,
+        "w": 0.00005008696184211389
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 18,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 48,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": -0.36596804510024455,
+        "y": 3.598149749423896,
+        "z": 6.8265211938783175
+      },
+      "quaternion": {
+        "x": 0.0012695620726504986,
+        "y": -0.7071412122148153,
+        "z": -0.0011987277639132765,
+        "w": -0.7070701925914096
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 24,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 41,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": 4.526173818813501,
+        "y": 3.5927705378456283,
+        "z": 6.82652237500566
+      },
+      "quaternion": {
+        "x": 0.001269654730001013,
+        "y": 0.7071411192334962,
+        "z": 0.0011986351065951806,
+        "w": -0.7070702855727611
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 25,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 42,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 7.395121292680349,
+        "y": 6.258069507142913,
+        "z": 1.516243219899584
+      },
+      "quaternion": {
+        "x": 0.5000249993749065,
+        "y": -0.4999749993750936,
+        "z": -0.5000249993749063,
+        "w": -0.49997499937509365
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 9,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 8,
+          "toPartId": 35,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 9,
+          "toPartId": 36,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": 7.395131785740791,
+        "y": 6.153138902896199,
+        "z": -0.8237470930695425
+      },
+      "quaternion": {
+        "x": -0.7070702551856752,
+        "y": -0.7071411513945008,
+        "z": 0.0012340851469100783,
+        "w": -0.0012342082375818967
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 34,
+          "toSocketIndex": 8
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 38,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "partName": "curved_squaretube_BézierCurve_0",
+      "position": {
+        "x": 7.39513224781349,
+        "y": 6.148518175723236,
+        "z": 3.866233472152049
+      },
+      "quaternion": {
+        "x": 0.49910161732116637,
+        "y": 0.4991515299784067,
+        "z": 0.500846858418465,
+        "w": -0.5008969456085413
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 34,
+          "toSocketIndex": 9
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 37,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 7.395302314120122,
+        "y": 4.558143895850574,
+        "z": 3.9706826656770082
+      },
+      "quaternion": {
+        "x": -0.4991767178829118,
+        "y": 0.5008719749442311,
+        "z": -0.4990764120055555,
+        "w": 0.5008718439069723
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 36,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 40,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 7.395303243215665,
+        "y": 4.5527646842470695,
+        "z": -0.9281613204790302
+      },
+      "quaternion": {
+        "x": 0.4990764122346586,
+        "y": 0.5008719751733571,
+        "z": 0.4991767176538086,
+        "w": 0.500871843677892
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 35,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 39,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": 7.39539949466211,
+        "y": 3.592770537845629,
+        "z": -0.9248102593578832
+      },
+      "quaternion": {
+        "x": 0.0017453444813909091,
+        "y": 0.00005008696184242792,
+        "z": -0.00005021845730769672,
+        "w": -0.9999984743698581
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 38,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 44,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "partName": "shock_body_Root_0",
+      "position": {
+        "x": 7.3953983135347645,
+        "y": 3.598149749423898,
+        "z": 3.967331604555861
+      },
+      "quaternion": {
+        "x": 0.000050087420048829734,
+        "y": -0.9999984743698352,
+        "z": -0.0017453444813680385,
+        "w": 0.000050218457307578984
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 5000,
+      "damping": 200,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": true,
+        "y": false,
+        "z": true,
+        "rx": true,
+        "ry": true,
+        "rz": true
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": true,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 37,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 43,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": -0.36131858462071936,
+        "y": 2.270163895520197,
+        "z": 6.886653991679054
+      },
+      "quaternion": {
+        "x": -0.0013049620945573825,
+        "y": 0.707141151313316,
+        "z": 0.0012341313415620836,
+        "w": 0.7070701281436241
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 32,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": 4.521536373957712,
+        "y": 2.2647726262818186,
+        "z": 6.76665552265979
+      },
+      "quaternion": {
+        "x": -0.0013050547565630066,
+        "y": -0.707141058336636,
+        "z": -0.001234038679588989,
+        "w": 0.7070702211203366
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 33,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": 7.455531111335501,
+        "y": 2.2701638955201986,
+        "z": 3.962682144076336
+      },
+      "quaternion": {
+        "x": -0.00005008490575962185,
+        "y": 0.9999983857345061,
+        "z": 0.0017954101867462824,
+        "w": -0.00005022096491059128
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 40,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": 7.33553264231624,
+        "y": 2.2647726262818195,
+        "z": -0.9201728145020955
+      },
+      "quaternion": {
+        "x": -0.001795410186769153,
+        "y": -0.00005008947600608811,
+        "z": 0.000050215949601748166,
+        "w": 0.9999983857345289
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 39,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": 4.531559263732784,
+        "y": 2.2701638955201986,
+        "z": -3.854167551879886
+      },
+      "quaternion": {
+        "x": 0.0012341313415620836,
+        "y": 0.7070701281436241,
+        "z": 0.0013049620945573825,
+        "w": -0.707141151313316
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 29,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": -0.35129569484564793,
+        "y": 2.264772626281815,
+        "z": -3.7341690828606215
+      },
+      "quaternion": {
+        "x": -0.0012340386795891,
+        "y": 0.7070702211203366,
+        "z": 0.0013050547565630621,
+        "w": 0.7071410583366361
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 28,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": -3.28529043222344,
+        "y": 2.2701638955201986,
+        "z": -0.9301957042771676
+      },
+      "quaternion": {
+        "x": -0.0017954101867461159,
+        "y": 0.000050220964910748304,
+        "z": -0.00005008490575977887,
+        "w": 0.9999983857345062
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 30,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "partName": "skid1_texture_pbr_v128_0",
+      "position": {
+        "x": -3.1652919632041745,
+        "y": 2.2647726262818204,
+        "z": 3.9526592543012637
+      },
+      "quaternion": {
+        "x": -0.000050215949601748186,
+        "y": -0.9999983857345289,
+        "z": -0.001795410186769486,
+        "w": -0.00005008947600577409
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 31,
+          "toSocketIndex": 1
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "partName": "red_hull_tube_Circle_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 9.258058973980125,
+        "z": 1.516443219946267
+      },
+      "quaternion": {
+        "x": 0.9990482203330475,
+        "y": -0.0000021809693600896574,
+        "z": 0.04361938731081176,
+        "w": -0.00004995241089167379
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 0,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 50,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "partName": "green_multi_hull_Cube_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 10.258058973980125,
+        "z": 1.5164432199462667
+      },
+      "quaternion": {
+        "x": -0.9999999999999999,
+        "y": 9.234224911648828e-18,
+        "z": 5.48557933918924e-18,
+        "w": -5.551115123125783e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 49,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 51,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 5,
+          "toPartId": 53,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 55,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 57,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 83,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 10.258058973980125,
+        "z": 3.4764432199462663
+      },
+      "quaternion": {
+        "x": -1.0575074398708914e-17,
+        "y": -0.7071067811865475,
+        "z": 2.484091709348354e-18,
+        "w": -0.7071067811865474
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 50,
+          "toSocketIndex": 4
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 52,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 65,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 10.258058973980125,
+        "z": 5.396443219946266
+      },
+      "quaternion": {
+        "x": -0.7071067811865474,
+        "y": 4.5781894521123e-17,
+        "z": 0.7071067811865475,
+        "w": -3.2722728413065755e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 51,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 66,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 4.045120339556031,
+        "y": 10.258058973980125,
+        "z": 1.5164432199462665
+      },
+      "quaternion": {
+        "x": -7.046656486901648e-17,
+        "y": -0.9999999999999998,
+        "z": 5.551115123125783e-17,
+        "w": 1.6653345369377348e-16
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 50,
+          "toSocketIndex": 5
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 54,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 64,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 5.96512033955603,
+        "y": 10.258058973980125,
+        "z": 1.516443219946266
+      },
+      "quaternion": {
+        "x": 1.6653345369377348e-16,
+        "y": 5.551115123125781e-17,
+        "z": 0.9999999999999999,
+        "w": 9.234224911648828e-18
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 53,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 63,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.0851203395560316,
+        "y": 10.258058973980125,
+        "z": -0.44355678005373245
+      },
+      "quaternion": {
+        "x": -8.907969733289767e-17,
+        "y": -0.7071067811865474,
+        "z": 7.60205312248404e-17,
+        "w": 0.7071067811865475
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 50,
+          "toSocketIndex": 2
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 56,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 60,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 2.0851203395560307,
+        "y": 10.258058973980125,
+        "z": -2.363556780053732
+      },
+      "quaternion": {
+        "x": 0.7071067811865475,
+        "y": 3.272272841306573e-17,
+        "z": 0.7071067811865474,
+        "w": 4.578189452112303e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 55,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 59,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 0.12512033955603163,
+        "y": 10.258058973980125,
+        "z": 1.5164432199462667
+      },
+      "quaternion": {
+        "x": -5.551115123125783e-17,
+        "y": 0,
+        "z": 5.199811504571881e-17,
+        "w": 0.9999999999999998
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 50,
+          "toSocketIndex": 3
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 58,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 61,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -1.7948796604439683,
+        "y": 10.258058973980125,
+        "z": 1.5164432199462667
+      },
+      "quaternion": {
+        "x": 0.9999999999999998,
+        "y": -9.234224911648834e-18,
+        "z": 0,
+        "w": 5.551115123125783e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 57,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 62,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 2.085119119504127,
+        "y": 10.16022269928408,
+        "z": -2.363556780043768
+      },
+      "quaternion": {
+        "x": 0.49997492395425164,
+        "y": 0.5000250751977583,
+        "z": -0.4999749235446886,
+        "w": 0.5000250747881541
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 56,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 2.085121552249189,
+        "y": 10.170222699284816,
+        "z": -0.4435567800437683
+      },
+      "quaternion": {
+        "x": 0.5000249239616466,
+        "y": 0.4999750752054875,
+        "z": -0.5000249235520426,
+        "w": 0.49997507479592423
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 55,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 0.12512033956599575,
+        "y": 10.170222699284816,
+        "z": 1.5164420072531093
+      },
+      "quaternion": {
+        "x": 2.89633809993101e-10,
+        "y": 0.7070715319145037,
+        "z": -0.7071420287015026,
+        "w": -2.896049356547558e-10
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 57,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": -1.7948796604340043,
+        "y": 10.16022269928408,
+        "z": 1.5164444399981702
+      },
+      "quaternion": {
+        "x": 2.896048913441315e-10,
+        "y": 0.7071422425816626,
+        "z": -0.7070713180129545,
+        "w": -2.8963394089057024e-10
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 58,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 5.965120339546066,
+        "y": 10.16022269928408,
+        "z": 1.5164419998943626
+      },
+      "quaternion": {
+        "x": 0.7070713180129545,
+        "y": 2.89634045594899e-10,
+        "z": 2.8960476053328186e-10,
+        "w": 0.7071422425816626
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 54,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 4.045120339546067,
+        "y": 10.170222699284816,
+        "z": 1.516444432639424
+      },
+      "quaternion": {
+        "x": 0.7071420287015026,
+        "y": 2.896050403460029e-10,
+        "z": 2.896336791717816e-10,
+        "w": 0.7070715319145037
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 53,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 2.0851191268628746,
+        "y": 10.170222699284816,
+        "z": 3.4764432199363022
+      },
+      "quaternion": {
+        "x": 0.5000249235520426,
+        "y": -0.4999750747959241,
+        "z": 0.5000249239616467,
+        "w": 0.4999750752054875
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 51,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "partName": "thruster3_material001_0",
+      "position": {
+        "x": 2.0851215596079355,
+        "y": 10.16022269928408,
+        "z": 5.396443219936302
+      },
+      "quaternion": {
+        "x": 0.4999749235446885,
+        "y": -0.5000250747881541,
+        "z": 0.4999749239542516,
+        "w": 0.5000250751977583
+      },
+      "keybind": " ",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 52,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 3.089193137537413,
+        "y": 6.384331980247212,
+        "z": 5.9662441735739
+      },
+      "quaternion": {
+        "x": 0.7070962635252682,
+        "y": 0.0038566965922108842,
+        "z": 0.0038566965922106067,
+        "w": 0.7070962635252683
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 12,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 1.0795937771677664,
+        "y": 6.391674964864915,
+        "z": 5.9662441735739
+      },
+      "quaternion": {
+        "x": 0.7071067811865475,
+        "y": 0,
+        "z": 1.1102230246251565e-16,
+        "w": 0.7071067811865475
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 12,
+          "toSocketIndex": 8
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 6.535121293230349,
+        "y": 6.391674964864917,
+        "z": 2.5217697822878495
+      },
+      "quaternion": {
+        "x": 0.5,
+        "y": 0.5000000000000001,
+        "z": -0.49999999999999983,
+        "w": 0.5000000000000001
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 9,
+          "toSocketIndex": 8
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 6.535121293230349,
+        "y": 6.384331980247214,
+        "z": 0.5121704219182027
+      },
+      "quaternion": {
+        "x": 0.5027196592037184,
+        "y": 0.5027196592037185,
+        "z": -0.497265466577056,
+        "w": 0.4972654665770561
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 9,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 3.090646901944297,
+        "y": 6.391674964864915,
+        "z": -2.9337577337747325
+      },
+      "quaternion": {
+        "x": 1.1102230246251565e-16,
+        "y": 0.7071067811865475,
+        "z": -0.7071067811865475,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 10,
+          "toSocketIndex": 8
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": 1.081047541574651,
+        "y": 6.384331980247212,
+        "z": -2.933757733774732
+      },
+      "quaternion": {
+        "x": 0.0038566965922106067,
+        "y": 0.7070962635252683,
+        "z": -0.7070962635252682,
+        "w": -0.0038566965922108842
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 10,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": -2.3648806141182845,
+        "y": 6.391674964864917,
+        "z": 0.5107166575113189
+      },
+      "quaternion": {
+        "x": 0.49999999999999983,
+        "y": -0.5000000000000001,
+        "z": 0.4999999999999999,
+        "w": 0.5000000000000001
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 11,
+          "toSocketIndex": 8
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "partName": "fueltank1_texture_pbr_v128_0",
+      "position": {
+        "x": -2.3648806141182845,
+        "y": 6.384331980247214,
+        "z": 2.5203160178809654
+      },
+      "quaternion": {
+        "x": 0.4972654665770559,
+        "y": -0.49726546657705606,
+        "z": 0.5027196592037183,
+        "w": 0.5027196592037186
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 1,
+          "toPartId": 11,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 5.535121293230349,
+        "y": 6.33671416813225,
+        "z": 2.5381778777220694
+      },
+      "quaternion": {
+        "x": 0.5,
+        "y": 0.5000000000000001,
+        "z": -0.49999999999999983,
+        "w": 0.5000000000000001
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 9,
+          "toSocketIndex": 6
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 5.535121293230349,
+        "y": 6.329490985849764,
+        "z": 0.4954015412340902
+      },
+      "quaternion": {
+        "x": 0.5027196592037184,
+        "y": 0.5027196592037185,
+        "z": -0.497265466577056,
+        "w": 0.4972654665770561
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 9,
+          "toSocketIndex": 5
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 1.0642786608905386,
+        "y": 6.329490985849764,
+        "z": -1.9337577337747323
+      },
+      "quaternion": {
+        "x": 0.0038566965922106067,
+        "y": 0.7070962635252683,
+        "z": -0.7070962635252682,
+        "w": -0.0038566965922108842
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 10,
+          "toSocketIndex": 5
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": -1.3648806141182845,
+        "y": 6.329490985849765,
+        "z": 2.537084898565078
+      },
+      "quaternion": {
+        "x": 0.4972654665770559,
+        "y": -0.49726546657705606,
+        "z": 0.5027196592037183,
+        "w": 0.5027196592037186
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 11,
+          "toSocketIndex": 5
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 3.1059620182215255,
+        "y": 6.329490985849764,
+        "z": 4.9662441735739
+      },
+      "quaternion": {
+        "x": 0.7070962635252682,
+        "y": 0.0038566965922108842,
+        "z": 0.0038566965922106067,
+        "w": 0.7070962635252683
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 2,
+          "toPartId": 12,
+          "toSocketIndex": 5
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 1.0631856817335466,
+        "y": 6.33671416813225,
+        "z": 4.9662441735739
+      },
+      "quaternion": {
+        "x": 0.7071067811865475,
+        "y": 0,
+        "z": 1.1102230246251565e-16,
+        "w": 0.7071067811865475
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 12,
+          "toSocketIndex": 6
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": -1.3648806141182845,
+        "y": 6.336714168132251,
+        "z": 0.49430856207709883
+      },
+      "quaternion": {
+        "x": 0.49999999999999983,
+        "y": -0.5000000000000001,
+        "z": 0.4999999999999999,
+        "w": 0.5000000000000001
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 11,
+          "toSocketIndex": 6
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 3.1070549973785173,
+        "y": 6.33671416813225,
+        "z": -1.9337577337747325
+      },
+      "quaternion": {
+        "x": 1.1102230246251565e-16,
+        "y": 0.7071067811865475,
+        "z": -0.7071067811865475,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 3,
+          "toPartId": 10,
+          "toSocketIndex": 6
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "partName": "motor_Root_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 11.508058973980125,
+        "z": 1.5164432199462667
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 5.485579339189241e-18,
+        "z": -9.234224911648826e-18,
+        "w": 0.9999999999999998
+      },
+      "keybind": "1",
+      "thrust": 500,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 500,
+      "lockedAxes": {
+        "x": true,
+        "y": true,
+        "z": true,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 50,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 84,
+          "toSocketIndex": 6
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "partName": "hexagon_strut_texture_pbr_v128_0",
+      "position": {
+        "x": 2.085120339556032,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453625
+      },
+      "quaternion": {
+        "x": -1.0408340855860843e-17,
+        "y": -0.7070714249637372,
+        "z": -0.7071421356415907,
+        "w": -2.6512131249059578e-18
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 6,
+          "toPartId": 83,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 85,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 0,
+          "toPartId": 86,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "partName": "hexagon_strut_texture_pbr_v128_0",
+      "position": {
+        "x": 3.9851203157141732,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453628
+      },
+      "quaternion": {
+        "x": -1.1102230246251565e-16,
+        "y": -0.7071421356415906,
+        "z": 0.7070714249637372,
+        "w": -5.551115123125783e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 84,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 87,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "partName": "hexagon_strut_texture_pbr_v128_0",
+      "position": {
+        "x": 0.1851203633978904,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453628
+      },
+      "quaternion": {
+        "x": 0.7070714249637372,
+        "y": -1.6653345369377348e-16,
+        "z": 0,
+        "w": -0.7071421356415906
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 84,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 88,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "partName": "hexagon_strut_texture_pbr_v128_0",
+      "position": {
+        "x": 5.8851202918723144,
+        "y": 12.269853002757216,
+        "z": 1.516481005145363
+      },
+      "quaternion": {
+        "x": -5.551115123125783e-17,
+        "y": 0.7070714249637372,
+        "z": 0.7071421356415906,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 85,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 89,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "partName": "hexagon_strut_texture_pbr_v128_0",
+      "position": {
+        "x": -1.7148796127602521,
+        "y": 12.269853002757216,
+        "z": 1.516481005145363
+      },
+      "quaternion": {
+        "x": -0.7071421356415906,
+        "y": 1.1102230246251565e-16,
+        "z": 1.1102230246251565e-16,
+        "w": -0.7070714249637372
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 86,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 90,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": 7.795120279951384,
+        "y": 12.269853002757216,
+        "z": 1.516481005145363
+      },
+      "quaternion": {
+        "x": 1.1102230246251565e-16,
+        "y": 0.7071421356415906,
+        "z": -0.7070714249637372,
+        "w": -5.551115123125783e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 87,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 92,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -3.6248796008393236,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453632
+      },
+      "quaternion": {
+        "x": -0.7070714249637372,
+        "y": 2.220446049250313e-16,
+        "z": 0,
+        "w": 0.7071421356415906
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 88,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 1,
+          "toPartId": 91,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "partName": "yellow_hull_capsule_Mball001_0",
+      "position": {
+        "x": -6.699989044503875,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453634
+      },
+      "quaternion": {
+        "x": 0.7071421356415906,
+        "y": -1.1102230246251565e-16,
+        "z": -1.1102230246251565e-16,
+        "w": 0.7070714249637372
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 90,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 96,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 97,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 98,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "partName": "yellow_hull_capsule_Mball001_0",
+      "position": {
+        "x": 10.870229723615932,
+        "y": 12.269853002757216,
+        "z": 1.5164810051453632
+      },
+      "quaternion": {
+        "x": 5.551115123125783e-17,
+        "y": -0.7070714249637372,
+        "z": -0.7071421356415906,
+        "w": 0
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 89,
+          "toSocketIndex": 1
+        },
+        {
+          "socketIndex": 4,
+          "toPartId": 93,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 3,
+          "toPartId": 94,
+          "toSocketIndex": 0
+        },
+        {
+          "socketIndex": 2,
+          "toPartId": 95,
+          "toSocketIndex": 0
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 11.87022972361593,
+        "y": 12.2697396716783,
+        "z": 3.1497917943091305
+      },
+      "quaternion": {
+        "x": 3.925034880246299e-17,
+        "y": -0.9999999999999998,
+        "z": 4.9789962505148006e-17,
+        "w": -3.925427403359498e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 92,
+          "toSocketIndex": 4
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 10.870229723615932,
+        "y": 12.2697396716783,
+        "z": 3.1497917943091296
+      },
+      "quaternion": {
+        "x": 3.925034880246299e-17,
+        "y": -0.9999999999999998,
+        "z": 4.9789962505148006e-17,
+        "w": -3.925427403359498e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 92,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": 9.870229723615932,
+        "y": 12.2697396716783,
+        "z": 3.1497917943091305
+      },
+      "quaternion": {
+        "x": 3.925034880246299e-17,
+        "y": -0.9999999999999998,
+        "z": 4.9789962505148006e-17,
+        "w": -3.925427403359498e-17
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 92,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": -5.699989044503875,
+        "y": 12.2696396716793,
+        "z": 3.149791784309131
+      },
+      "quaternion": {
+        "x": 0.9999999949999998,
+        "y": -1.5700924567211595e-16,
+        "z": 7.850462263967773e-21,
+        "w": -0.0000999999994998833
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 91,
+          "toSocketIndex": 2
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": -6.699989044503875,
+        "y": 12.2696396716793,
+        "z": 3.14979178430913
+      },
+      "quaternion": {
+        "x": 0.9999999949999998,
+        "y": -1.5700924567211595e-16,
+        "z": 7.850462263967773e-21,
+        "w": -0.0000999999994998833
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 91,
+          "toSocketIndex": 3
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "partName": "fueltank3_texture_pbr_v128_0",
+      "position": {
+        "x": -7.699989044503875,
+        "y": 12.2696396716793,
+        "z": 3.149791784309131
+      },
+      "quaternion": {
+        "x": 0.9999999949999998,
+        "y": -1.5700924567211595e-16,
+        "z": 7.850462263967773e-21,
+        "w": -0.0000999999994998833
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "speed": 10,
+      "torque": 5000,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": false,
+      "connections": [
+        {
+          "socketIndex": 0,
+          "toPartId": 91,
+          "toSocketIndex": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "name": "test",
+  "createdAt": "2025-12-28T20:12:20.354Z",
+  "parts": [
+    {
+      "id": 0,
+      "partName": "hull3_texture_pbr_v128_0",
+      "position": {
+        "x": -0.0752587298616696,
+        "y": 2.101542003452778,
+        "z": 1.3126496347500574
+      },
+      "quaternion": {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "w": 1
+      },
+      "keybind": null,
+      "thrust": 0,
+      "stiffness": 50,
+      "damping": 15,
+      "lockedAxes": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "angularLimits": {
+        "x": 30,
+        "y": 30,
+        "z": 30
+      },
+      "linearLimits": null,
+      "springs": {
+        "x": false,
+        "y": false,
+        "z": false,
+        "rx": false,
+        "ry": false,
+        "rz": false
+      },
+      "isRoot": true,
+      "connections": []
+    }
+  ]
+}

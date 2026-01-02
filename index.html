@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scraparatus</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "/jonsgames/libs/three/build/three.module.js",
+            "three/examples/jsm/": "/jonsgames/libs/three/examples/jsm/",
+            "lil-gui": "/jonsgames/libs/lil-gui/lil-gui.esm.js",
+            "socket.io-client": "/jonsgames/libs/socket.io/socket.io.esm.min.js"
+        }
+    }
+    </script>
+    <script src="/jonsgames/libs/ammo/ammo.js"></script>
+</head>
+<body>
+    <div id="load-screen">
+        <div class="load-background"></div>
+        <div class="load-content">
+            <h1 class="load-title" id="load-title">
+                <span class="loading-text">LOADING ...</span>
+                <span class="ready-text" style="display: none;">
+                    <span class="ready-letter" style="--i:0">R</span><span class="ready-letter" style="--i:1">E</span><span class="ready-letter" style="--i:2">A</span><span class="ready-letter" style="--i:3">D</span><span class="ready-letter" style="--i:4">Y</span><span class="ready-letter" style="--i:5">!</span>
+                </span>
+                <div class="ready-shockwave"></div>
+            </h1>
+            <div class="loader-container">
+                <div class="tech-loader">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <div id="loading-text">INITIALIZING SYSTEMS...</div>
+            </div>
+            <div id="start-prompt" class="hidden">
+                <button id="btn-enter-game">CLICK TO START</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-menu" class="panel full-screen-menu hidden">
+        
+        <div class="menu-grid">
+            <!-- Single Player -->
+            <div class="menu-section">
+                <h2>Single Player</h2>
+                <div class="card-row">
+                    <div class="menu-card" id="btn-mode-flight-training">
+                        <div class="card-thumb" style="background-image: url('images/menu/flight_training_mode.png');"></div>
+                        <div class="card-info">
+                            <h3>Flight Training</h3>
+                            <p>Master piloting skills.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" id="btn-mode-height">
+                        <div class="card-thumb" style="background-image: url('images/menu/height_challenge.png');"></div>
+                        <div class="card-info">
+                            <h3>Altitude Challenge</h3>
+                            <p>Build for altitude and lift.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" id="btn-mode-sandbox">
+                        <div class="card-thumb" style="background-image: url('images/menu/sandbox_mode.png');"></div>
+                        <div class="card-info">
+                            <h3>Sandbox</h3>
+                            <p>Build without limits.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" id="btn-mode-story">
+                        <div class="card-thumb" style="background-color: #4a3b3b;"></div> <!-- Placeholder -->
+                        <div class="card-info">
+                            <h3>Story Mode</h3>
+                            <p>Embark on a journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Multiplayer -->
+            <div class="menu-section">
+                <h2>Multiplayer</h2>
+                <div class="card-row">
+                    <div class="menu-card" id="btn-mode-mp-height">
+                        <div class="card-thumb" style="background-image: url('images/menu/mp_height_challenge.png');"></div>
+                        <div class="card-info">
+                            <h3>VS Altitude Challenge</h3>
+                            <p>Compete for the highest score.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" id="btn-mode-mp-coop">
+                        <div class="card-thumb" style="background-color: #3b4a4a;"></div> <!-- Placeholder -->
+                        <div class="card-info">
+                            <h3>Co-op Missions</h3>
+                            <p>Collaborative engineering goals.</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" id="btn-mode-mp-battle">
+                        <div class="card-thumb" style="background-color: #4a3b4a;"></div> <!-- Placeholder -->
+                        <div class="card-info">
+                            <h3>Battle Mode</h3>
+                            <p>Arena combat with custom ships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Left Settings Panel -->
+    <div id="bottom-left-settings" class="panel settings-floating-panel">
+        <div class="menu-section">
+            <h2 class="mini-header">Environment</h2>
+            <div class="control-group">
+                <select id="menu-environment-select" class="menu-select">
+                    <option value="grid" selected>Cyber Grid</option>
+                    <option value="space">Outer Space</option>
+                    <option value="nebula">Cosmic Nebula</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="menu-section" style="margin-top: 15px;">
+            <h2 class="mini-header">Audio</h2>
+            <div class="control-group">
+                <label class="custom-check" style="margin-bottom: 8px;">
+                    <input type="checkbox" id="check-music" checked>
+                    <span class="checkmark"></span> Music
+                </label>
+                <label class="custom-check">
+                    <input type="checkbox" id="check-sfx" checked>
+                    <span class="checkmark"></span> Sound FX
+                </label>
+            </div>
+        </div>
+
+        <div class="menu-section" style="margin-top: 15px;">
+            <h2 class="mini-header">Tutorials</h2>
+            <div class="control-group">
+                <button id="btn-reset-tutorials" class="menu-btn" style="font-size: 0.75rem; padding: 8px 12px; width: 100%;">Re-enable Tutorials</button>
+                <p id="tutorials-status" style="font-size: 0.7rem; color: #8892b0; margin-top: 5px; text-align: center;"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="keybind-panel" class="panel hidden">
+        <h3 style="text-align: center; margin-bottom: 10px; color: #64ffda; text-transform: uppercase; letter-spacing: 2px;">Vessel Controls</h3>
+        <div id="keybind-list" class="keybind-grid">
+            <!-- Populated by Simulator.js -->
+        </div>
+    </div>
+
+    <div id="mode-selector" class="hidden">
+        <button id="btn-editor">Part Editor</button>
+        <button id="btn-builder">Building Mode</button>
+        <button id="btn-simulate">Simulate Mode</button>
+    </div>
+
+    <div id="ui-container">
+
+        <div id="environment-panel" class="panel">
+            <div class="environment-selector" style="border-top: none; margin-top: 0; padding-top: 0;">
+                <label for="environment-select">Environment:</label>
+                <select id="environment-select">
+                    <option value="grid" selected>Cyber Grid</option>
+                    <option value="space">Outer Space</option>
+                    <option value="nebula">Cosmic Nebula</option>
+                </select>
+            </div>
+        </div>
+        
+        <div id="palette-panel" class="panel">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #444; margin-bottom: 10px; padding-bottom: 5px;">
+                <h3 style="margin: 0; border: none; padding: 0;">Part Palette</h3>
+                <label class="custom-check" style="font-size: 0.75rem; padding-left: 20px; margin: 0;">
+                    <input type="checkbox" id="check-place-multiple">
+                    <span class="checkmark" style="height: 14px; width: 14px;"></span>
+                    Place Multiple
+                </label>
+            </div>
+            <div id="part-palette" class="palette-grid">
+                <!-- Parts populated here -->
+            </div>
+        </div>
+    </div>
+
+    <div id="top-right-controls" style="position: absolute; top: 10px; right: 10px; width: 220px; z-index: 10; display: flex; flex-direction: column; gap: 0; pointer-events: none;">
+        <div id="editor-controls" class="panel hidden" style="pointer-events: auto; margin-bottom: 8px;">
+            <h3>Part Editor</h3>
+            <div class="control-group">
+                <label>Edit Mode:</label>
+                <div style="display: flex; gap: 5px;">
+                    <button id="btn-mode-sockets" style="flex: 1;" class="active">Sockets</button>
+                    <button id="btn-mode-parts" style="flex: 1;">Parts</button>
+                </div>
+            </div>
+            <div class="control-group">
+                <label>Default Mass:</label>
+                <input type="number" id="edit-default-mass" step="0.1" style="width: 60px;">
+            </div>
+            <div id="edit-thrust-group" class="control-group hidden">
+                <label>Default Thrust:</label>
+                <input type="number" id="edit-default-thrust" step="1" style="width: 60px;">
+            </div>
+            <div class="control-group">
+                <label>Metalness:</label>
+                <input type="range" id="edit-metalness" min="0" max="1" step="0.01" value="0" style="width: 120px;">
+                <span id="edit-metalness-val">0.0</span>
+            </div>
+            <div class="control-group">
+                <label>Roughness:</label>
+                <input type="range" id="edit-roughness" min="0" max="1" step="0.01" value="1" style="width: 120px;">
+                <span id="edit-roughness-val">1.0</span>
+            </div>
+            <hr>
+            <h4>Sockets</h4>
+            <div class="control-group">
+                <label class="custom-check">
+                    <input type="checkbox" id="check-add-socket-mode">
+                    <span class="checkmark"></span> Add Socket Mode
+                </label>
+            </div>
+            <div class="control-group">
+                <label for="grid-snap">Snap Grid:</label>
+                <select id="grid-snap">
+                    <option value="1">1m</option>
+                    <option value="0.5" selected>0.5m</option>
+                    <option value="0.25">0.25m</option>
+                    <option value="0.125">0.125m</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <button id="btn-save-sockets">Save All Parts & Sockets</button>
+            </div>
+            
+            <div id="edit-socket-props" class="control-group hidden">
+                <label class="custom-check">
+                    <input type="checkbox" id="sock-cycle" checked>
+                    <span class="checkmark"></span> Cycle to this socket
+                </label>
+            </div>
+
+            <div id="edit-socket-position" class="control-group hidden">
+                <label>Socket Position (Local):</label>
+                <div style="display: flex; flex-direction: column; gap: 5px; margin-top: 5px;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">X</span>
+                        <input type="number" id="sock-pos-x" step="0.01" placeholder="X" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Y</span>
+                        <input type="number" id="sock-pos-y" step="0.01" placeholder="Y" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Z</span>
+                        <input type="number" id="sock-pos-z" step="0.01" placeholder="Z" style="flex: 1;">
+                    </div>
+                </div>
+            </div>
+            <div id="edit-socket-rotation" class="control-group hidden">
+                <label>Socket Rotation (Deg):</label>
+                <div style="display: flex; flex-direction: column; gap: 5px; margin-top: 5px;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">X</span>
+                        <input type="number" id="sock-rot-x" step="5" placeholder="X" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Y</span>
+                        <input type="number" id="sock-rot-y" step="5" placeholder="Y" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Z</span>
+                        <input type="number" id="sock-rot-z" step="5" placeholder="Z" style="flex: 1;">
+                    </div>
+                </div>
+            </div>
+
+            <div id="edit-part-position" class="control-group hidden">
+                <label>Part Offset (Local):</label>
+                <div style="display: flex; flex-direction: column; gap: 5px; margin-top: 5px;">
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">X</span>
+                        <input type="number" id="part-pos-x" step="0.001" placeholder="X" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Y</span>
+                        <input type="number" id="part-pos-y" step="0.001" placeholder="Y" style="flex: 1;">
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span style="width: 12px; font-size: 0.8em; color: #aaa;">Z</span>
+                        <input type="number" id="part-pos-z" step="0.001" placeholder="Z" style="flex: 1;">
+                    </div>
+                </div>
+                <div style="margin-top: 5px; font-size: 0.8em; color: #00ff00;" id="selected-part-name"></div>
+            </div>
+
+            <div id="socket-list"></div>
+        </div>
+
+        <div id="simulate-controls" class="panel hidden" style="pointer-events: auto; margin-bottom: 8px;">
+            <h3>Simulation</h3>
+            <p>Use your chosen keybinds to fly the vessel!</p>
+            <div class="control-group">
+                <label>G-Force: <span id="gforce-value">0.0</span></label>
+            </div>
+            <div class="control-group">
+                <label>Fuel: <span id="fuel-value" style="color: #00ffff; font-weight: bold;">100%</span></label>
+            </div>
+            <div class="control-group">
+                <label>Damping: <span id="sim-damping-val">0.1</span></label>
+                <input type="range" id="sim-damping" min="0" max="1" step="0.01" value="0.1">
+            </div>
+            <div class="control-group">
+                <label for="camera-mode">Camera Mode:</label>
+                <select id="camera-mode" class="menu-select">
+                    <option value="chase" selected>Chase Camera</option>
+                    <option value="free">Free Roam</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="builder-controls" class="panel hidden" style="pointer-events: auto; margin-bottom: 8px;">
+            <h3>Building Mode</h3>
+            <p>Design & build your vessel.</p>
+            <p id="builder-instructions">Left Click to Place.<br>Right Click to Rotate.</p>
+            <hr>
+            <div class="control-group" style="display: flex; gap: 10px;">
+                <button id="btn-save-build" style="flex: 1;">Save Build</button>
+                <button id="btn-load-build" style="flex: 1;">Load Build</button>
+            </div>
+        </div>
+
+        <div id="global-controls" class="panel hidden" style="pointer-events: auto;">
+            <button id="btn-quit-to-menu-global" class="menu-btn" style="width: 100%; padding: 10px; font-size: 0.9rem;">QUIT TO MENU</button>
+        </div>
+    </div>
+
+    <div id="details-panel" class="hidden">
+        <div class="panel-header-section">
+            <h3 id="detail-name">Part Name</h3>
+            <button id="btn-delete-part" class="btn-danger-small" style="margin-right: 15px;">Delete</button>
+            <div class="stat-badge">Mass: <span id="detail-mass">0</span>kg</div>
+            <button id="btn-close-details" class="icon-btn" title="Close">×</button>
+        </div>
+
+        <div class="panel-body-section">
+            <!-- Dynamic Controls Area -->
+            <div id="controls-container">
+                
+                <!-- Thruster Controls -->
+                <div id="thrust-control" class="control-module hidden">
+                    <h4>Thruster Settings</h4>
+                    <div class="control-row">
+                        <label>Thrust</label>
+                        <input type="range" id="detail-thrust-slider" min="0" max="1000" value="0">
+                        <input type="number" id="detail-thrust-input" min="0" max="1000" value="0">
+                    </div>
+                </div>
+
+                <!-- Motor Controls -->
+                <div id="motor-control" class="control-module hidden">
+                    <h4>Motor Settings</h4>
+                    <div class="control-row">
+                        <label>Activation</label>
+                        <select id="detail-motor-activation" class="menu-select" style="width: 100%;">
+                            <option value="hold">Push to Spin</option>
+                            <option value="toggle">Toggle On/Off</option>
+                        </select>
+                    </div>
+                    <div class="control-row">
+                        <label>Speed</label>
+                        <input type="range" id="detail-motor-speed-slider" min="-100" max="100" step="1" value="10">
+                        <input type="number" id="detail-motor-speed-input" min="-100" max="100" step="1" value="10">
+                    </div>
+                    <div class="control-row">
+                        <label>Torque</label>
+                        <input type="range" id="detail-motor-torque-slider" min="0" max="5000" step="10" value="500">
+                        <input type="number" id="detail-motor-torque-input" min="0" max="5000" step="10" value="500">
+                    </div>
+                    <div class="control-row">
+                        <label>Spin Down</label>
+                        <input type="range" id="detail-motor-spindown-slider" min="1" max="50" step="1" value="5">
+                        <input type="number" id="detail-motor-spindown-input" min="1" max="50" step="1" value="5">
+                    </div>
+                </div>
+
+                <!-- Suspension/Spring Controls -->
+                <div id="spring-control" class="control-module hidden">
+                    <h4 id="spring-header">Tuning</h4>
+                    <div class="control-row">
+                        <label id="label-stiffness" style="flex-basis: 120px;">Joint Stiffness</label>
+                        <input type="range" id="detail-stiffness-slider" min="0" max="20000" value="50">
+                        <input type="number" id="detail-stiffness-input" min="0" max="20000" value="50">
+                    </div>
+                    <div class="control-row">
+                        <label id="label-damping" style="flex-basis: 120px;">Damping Level (Resist Bouncing)</label>
+                        <input type="range" id="detail-damping-slider" min="0" max="10000" step="1" value="15">
+                        <input type="number" id="detail-damping-input" min="0" max="10000" step="1" value="15">
+                    </div>
+                </div>
+
+                <!-- Fuel Controls -->
+                <div id="fuel-control" class="control-module hidden">
+                    <h4>Fuel System</h4>
+                    <div class="stat-row">
+                        <span>Capacity:</span> <span id="detail-fuel-val">0</span>L
+                    </div>
+                    <div class="stat-row">
+                        <span>Tank Mass:</span> <span id="detail-container-mass">0</span>kg
+                    </div>
+                </div>
+
+                <!-- Ball & Socket Controls -->
+                <div id="ball-socket-control" class="control-module hidden">
+                    <h4>Joint Options</h4>
+                    <div id="bs-standard-controls">
+                        <!-- Linear Locks -->
+                        <div class="toggle-group" id="container-lock-lin">
+                            <span class="label-small" id="label-lock-lin" style="width: 80px;">Lock Move:</span>
+                            <label class="custom-check"><input type="checkbox" id="lock-x"><span class="checkmark"></span> X axis</label>
+                            <label class="custom-check"><input type="checkbox" id="lock-y"><span class="checkmark"></span> Y axis</label>
+                            <label class="custom-check"><input type="checkbox" id="lock-z"><span class="checkmark"></span> Z axis</label>
+                        </div>
+                        
+                        <!-- Rotational Locks -->
+                        <div class="toggle-group">
+                            <span class="label-small" style="width: 80px;">Lock Rotation:</span>
+                            <label class="custom-check"><input type="checkbox" id="lock-rx"><span class="checkmark"></span> X axis</label>
+                            <label class="custom-check"><input type="checkbox" id="lock-ry"><span class="checkmark"></span> Y axis</label>
+                            <label class="custom-check"><input type="checkbox" id="lock-rz"><span class="checkmark"></span> Z axis</label>
+                        </div>
+
+                        <!-- Angular Limits -->
+                        <div class="limit-section" style="display: flex; flex-direction: column; align-items: flex-start; gap: 8px;">
+                            <span class="label-small" style="width: 100%;">Limit Angular Movement:</span>
+                            <div class="steppers-container">
+                                <div class="stepper-item">
+                                    <span class="axis-label-mini">X axis</span>
+                                    <div class="stepper" data-target="limit-rx">
+                                        <button class="step-btn down">-</button>
+                                        <span class="step-val" id="disp-limit-rx">30&deg;</span>
+                                        <button class="step-btn up">+</button>
+                                    </div>
+                                    <input type="hidden" id="limit-rx" value="30">
+                                </div>
+                                <div class="stepper-item">
+                                    <span class="axis-label-mini">Y axis</span>
+                                    <div class="stepper" data-target="limit-ry">
+                                        <button class="step-btn down">-</button>
+                                        <span class="step-val" id="disp-limit-ry">30&deg;</span>
+                                        <button class="step-btn up">+</button>
+                                    </div>
+                                    <input type="hidden" id="limit-ry" value="30">
+                                </div>
+                                <div class="stepper-item">
+                                    <span class="axis-label-mini">Z axis</span>
+                                    <div class="stepper" data-target="limit-rz">
+                                        <button class="step-btn down">-</button>
+                                        <span class="step-val" id="disp-limit-rz">30&deg;</span>
+                                        <button class="step-btn up">+</button>
+                                    </div>
+                                    <input type="hidden" id="limit-rz" value="30">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="bs-actuator-controls" style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #444;">
+                        <span class="label-small" style="width: 100%; display:block; margin-bottom: 5px;">Joint Motor (Actuator):</span>
+                        
+                        <div class="control-row">
+                            <label style="flex-basis: 80px;">Axis</label>
+                            <select id="detail-joint-axis" class="menu-select" style="width: 100%;">
+                                <option value="none">None</option>
+                                <option value="rx">Rotation X (Torque)</option>
+                                <option value="ry">Rotation Y (Torque)</option>
+                                <option value="rz">Rotation Z (Torque)</option>
+                            </select>
+                        </div>
+                        
+                        <div id="joint-motor-settings" class="hidden">
+                             <div class="control-row">
+                                <label style="flex-basis: 80px;">Keys (-/+)</label>
+                                <button id="btn-joint-keybind" class="menu-button" style="width: 100%;">None / None</button>
+                             </div>
+                             
+                             <div class="control-row">
+                                <label style="flex-basis: 80px;">Speed</label>
+                                <input type="range" id="detail-joint-speed-slider" min="0" max="100" step="1" value="10">
+                                <input type="number" id="detail-joint-speed-input" class="number-input" style="width: 50px;" value="10">
+                             </div>
+                             
+                             <div class="control-row">
+                                <label style="flex-basis: 80px;">Max Torque</label>
+                                <input type="range" id="detail-joint-force-slider" min="0" max="5000" step="100" value="500">
+                                <input type="number" id="detail-joint-force-input" class="number-input" style="width: 50px;" value="500">
+                             </div>
+                        </div>
+                    </div>
+                    <div id="bs-suspension-controls" class="hidden"></div>
+                </div>
+
+                <!-- Keybind Actions -->
+                <div id="keybind-control" class="control-module hidden">
+                    <h4>Input</h4>
+                    <div class="control-row">
+                        <span class="key-badge" id="detail-key-val">NONE</span>
+                        <button id="btn-change-key" class="btn-small">Rebind</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="part-preview-panel" class="panel preview-hidden">
+        <div class="preview-container">
+            <img id="preview-image" src="" alt="Part Preview">
+        </div>
+        <div id="preview-details">
+            <h3 id="preview-title">Part Name</h3>
+            <div id="preview-description">Part description goes here.</div>
+            <div id="preview-stats"></div>
+        </div>
+    </div>
+    
+    <div id="modal-overlay" class="hidden">
+        <div class="modal panel">
+            <h3 id="modal-title">Thruster Keybind</h3>
+            <p id="modal-prompt">What key should operate this part?</p>
+
+            <!-- Motor Operation Mode (only shown for motors) -->
+            <div id="modal-motor-mode" class="control-group hidden">
+                <label style="margin-bottom: 8px; display: block;">Operation Mode:</label>
+                <div style="display: flex; gap: 10px; margin-bottom: 15px;">
+                    <label class="radio-pill">
+                        <input type="radio" name="motor-mode" value="bidirectional" checked>
+                        <span>Bi-directional</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" name="motor-mode" value="oneway">
+                        <span>One Direction</span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Bi-directional keys (two keys needed) -->
+            <div id="modal-bidir-keys" class="hidden">
+                <div style="display: flex; gap: 15px; justify-content: center; margin-bottom: 15px;">
+                    <div class="key-input-group">
+                        <label>Counter-clockwise</label>
+                        <div class="keybind-display-small" id="keybind-ccw">Press key...</div>
+                    </div>
+                    <div class="key-input-group">
+                        <label>Clockwise</label>
+                        <div class="keybind-display-small" id="keybind-cw">Press key...</div>
+                    </div>
+                </div>
+                <p class="modal-hint">Click a box then press a key to assign</p>
+            </div>
+
+            <!-- Single key display (for thrusters and one-way motors) -->
+            <div id="keybind-display">Press a key...</div>
+
+            <!-- One-way motor options -->
+            <div id="modal-oneway-options" class="control-group hidden">
+                <div style="margin-bottom: 12px;">
+                    <label style="margin-bottom: 5px; display: block;">Direction:</label>
+                    <div style="display: flex; gap: 10px;">
+                        <label class="radio-pill">
+                            <input type="radio" name="motor-direction" value="cw" checked>
+                            <span>Clockwise</span>
+                        </label>
+                        <label class="radio-pill">
+                            <input type="radio" name="motor-direction" value="ccw">
+                            <span>Counter-clockwise</span>
+                        </label>
+                    </div>
+                </div>
+                <div>
+                    <label style="margin-bottom: 5px; display: block;">Activation:</label>
+                    <div style="display: flex; gap: 10px;">
+                        <label class="radio-pill">
+                            <input type="radio" name="motor-activation" value="hold" checked>
+                            <span>Push to Spin</span>
+                        </label>
+                        <label class="radio-pill">
+                            <input type="radio" name="motor-activation" value="toggle">
+                            <span>Toggle On/Off</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-thrust-control" class="control-group hidden">
+                <label>Set thrust level: <span id="modal-thrust-val">0</span></label>
+                <div style="display: flex; align-items: center; gap: 5px; margin-top: 8px;">
+                    <input type="range" id="modal-thrust-slider" min="0" max="1000" value="0" style="flex-grow: 1;">
+                    <input type="number" id="modal-thrust-input" min="0" max="1000" value="0" style="width: 60px;">
+                </div>
+                <div class="thrust-warning">
+                    Warning: Fuel consumption scales quadratically. Doubling thrust burns 4x fuel.
+                </div>
+            </div>
+
+            <div class="modal-buttons">
+                <button id="btn-confirm-bind" class="hidden">Confirm</button>
+                <button id="btn-cancel-bind">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="saveload-modal" class="hidden">
+        <div class="modal">
+            <h3 id="saveload-title">Saved Builds</h3>
+            <div id="saveload-content"></div>
+            <div class="modal-buttons">
+                <button id="btn-close-saveload">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mp-menu-modal" class="hidden" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; display: flex; align-items: center; justify-content: center;">
+        <div class="modal panel" style="width: 400px; padding: 30px;">
+            <h2 style="color: #64ffda; margin-bottom: 20px;">MULTIPLAYER</h2>
+            
+            <div id="mp-selection-view">
+                <p>Choose your role in the challenge:</p>
+                
+                <div id="host-settings" class="control-group" style="margin-bottom: 20px; background: rgba(0,0,0,0.3); padding: 10px; border-radius: 4px;">
+                    <label style="color: #aaa; font-size: 0.9em; margin-bottom: 5px; display: block;">Game Mode Settings</label>
+                    
+                    <div style="margin-bottom: 10px;">
+                        <select id="mp-game-mode" class="menu-select" style="width: 100%;">
+                            <option value="standard">Standard Challenge</option>
+                            <option value="banger">Bring Your Own Banger</option>
+                            <option value="minimalist">Minimalist Engineering</option>
+                            <option value="high_achiever">High Achiever</option>
+                        </select>
+                        <div id="mode-description" style="font-size: 0.75rem; color: #8892b0; margin-top: 5px; font-style: italic;">
+                            Standard rules. 3 minutes to build & fly.
+                        </div>
+                    </div>
+
+                    <div id="target-score-group" class="hidden" style="margin-bottom: 10px;">
+                        <label style="font-size: 0.8em;">Target Score:</label>
+                        <input type="number" id="mp-target-score" value="10000" step="1000" min="1000" style="width: 100px; background: #112240; color: #64ffda; border: 1px solid #233554; padding: 2px 5px;">
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px;">
+                        <label style="font-size: 0.8em;">Timer:</label>
+                        <label class="custom-check" style="font-size: 0.8em;">
+                            <input type="checkbox" id="mp-no-timer">
+                            <span class="checkmark" style="width: 14px; height: 14px;"></span> No Timer
+                        </label>
+                    </div>
+                    
+                    <div id="timer-slider-group">
+                        <input type="range" id="mp-timer-slider" min="1" max="10" value="3" step="1" style="width: 100%;">
+                        <div style="text-align: right; font-size: 0.8em; color: #64ffda;"><span id="mp-timer-display">3</span> Minutes</div>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <button id="btn-mp-host" class="menu-btn" style="padding: 15px;">HOST GAME</button>
+                    <button id="btn-mp-join" class="menu-btn" style="padding: 15px;">JOIN GAME</button>
+                </div>
+            </div>
+
+            <div id="mp-join-input" class="hidden">
+                <p>Enter the 4-digit room code:</p>
+                <div class="room-code-container" id="room-code-display">
+                    <div class="digit-slot" data-index="0"></div>
+                    <div class="digit-slot" data-index="1"></div>
+                    <div class="digit-slot" data-index="2"></div>
+                    <div class="digit-slot" data-index="3"></div>
+                </div>
+                <input type="text" id="mp-room-code" maxlength="4" autocomplete="off" style="position: absolute; opacity: 0; pointer-events: none; width: 0; height: 0;">
+                <div id="mp-join-status" style="color: #8892b0; font-size: 0.85rem; margin-top: 10px; height: 1.2em; font-style: italic;"></div>
+            </div>
+
+            <div id="mp-host-display" class="hidden">
+                <p>Share this code with your opponent:</p>
+                <div id="display-room-code" style="font-size: 3rem; color: #64ffda; font-weight: bold; letter-spacing: 10px; margin: 20px 0; background: #112240; padding: 10px; border-radius: 4px;">----</div>
+                <div id="mp-waiting-status" style="color: #8892b0; font-style: italic;">Waiting for opponent to join...</div>
+                <div class="loader" style="margin: 20px auto;"></div>
+            </div>
+
+            <div class="modal-buttons" style="margin-top: 25px;">
+                <button id="btn-mp-cancel" style="width: 100%;">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="confirm-reset-modal" class="hidden" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; display: flex; align-items: center; justify-content: center;">
+        <div class="modal panel" style="text-align: center; max-width: 400px;">
+            <h2 style="color: #ff5555; margin-bottom: 15px;">RESET BUILD?</h2>
+            <p style="color: #ccd6f6; margin-bottom: 20px;">This will clear all parts and start fresh. This action cannot be undone.</p>
+            <div style="display: flex; gap: 10px; justify-content: center;">
+                <button id="btn-confirm-reset" class="btn-danger" style="flex: 1;">RESET</button>
+                <button id="btn-cancel-reset" class="menu-btn" style="flex: 1;">CANCEL</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mp-game-over-modal" class="hidden" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 2000; display: flex; align-items: center; justify-content: center;">
+        <div class="modal panel" style="text-align: center;">
+            <h2 style="color: #64ffda; margin-bottom: 20px;">MATCH COMPLETE</h2>
+            <div style="display: flex; justify-content: space-around; margin-bottom: 20px;">
+                <div>
+                    <div style="font-size: 0.8rem; color: #aaa;">YOUR SCORE</div>
+                    <div id="final-local-score" style="font-size: 2rem; color: #fff;">0</div>
+                </div>
+                <div>
+                    <div style="font-size: 0.8rem; color: #aaa;">OPPONENT</div>
+                    <div id="final-remote-score" style="font-size: 2rem; color: #ff5555;">0</div>
+                </div>
+            </div>
+            <div id="mp-result-message" style="font-size: 1.5rem; font-weight: bold; margin-bottom: 20px; color: #ffaa00;">DRAW</div>
+            <div style="display: flex; gap: 10px;">
+                <button id="btn-mp-menu" class="menu-btn" style="flex: 1;">RETURN TO MENU</button>
+                <button id="btn-mp-close" class="menu-btn" style="flex: 1;">FREE FLY</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification-area" style="position: fixed; top: 30px; left: 50%; transform: translateX(-50%); z-index: 3000; display: flex; flex-direction: column; gap: 10px; pointer-events: none; align-items: center; width: 100%; max-width: 600px;"></div>
+
+    <div id="score-display" class="hidden panel" style="position: fixed; top: 20px; left: 50%; transform: translateX(-50%); width: auto; min-width: 500px; text-align: center; pointer-events: auto; z-index: 100; padding: 15px 20px;">
+        <div id="score-mode-title" style="font-size: 0.8rem; color: #64ffda; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 5px;">Altitude Challenge</div>
+        
+        <div id="mp-scoreboard" class="hidden" style="display: flex; justify-content: space-around; width: 100%; margin-bottom: 10px; border-bottom: 1px solid #444; padding-bottom: 5px;">
+            <div style="text-align: center;">
+                <div style="font-size: 0.7rem; color: #aaa;">YOU</div>
+                <div id="score-local-best" style="font-size: 1.2rem; color: #fff;">0</div>
+            </div>
+            <div style="text-align: center;">
+                <div style="font-size: 0.7rem; color: #aaa;">TIMER</div>
+                <div id="mp-timer" style="font-size: 1.2rem; color: #ff00ff;">03:00</div>
+            </div>
+            <div style="text-align: center;">
+                <div style="font-size: 0.7rem; color: #aaa;">OPPONENT</div>
+                <div id="score-remote-best" style="font-size: 1.2rem; color: #ff5555;">0</div>
+            </div>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 15px;">
+            <!-- Left Button -->
+            <button id="btn-reset-build" class="menu-btn hidden" style="padding: 10px 15px; font-size: 0.8rem; white-space: nowrap;">RESET BUILD</button>
+            <button id="btn-reset-sim" class="menu-btn hidden" style="padding: 10px 15px; font-size: 0.8rem; white-space: nowrap;">RESET SIMULATION</button>
+
+            <!-- Center Score Section -->
+            <div style="flex: 1; text-align: center;">
+                <div style="font-size: 2.5rem; font-weight: bold; color: #64ffda; font-family: 'Courier New', Courier, monospace; line-height: 1; transition: color 0.2s;">
+                    <span id="score-value" style="display: inline-block;">0</span>
+                </div>
+                <div style="font-size: 0.9rem; color: #8892b0; margin-top: 5px;">
+                    Mass: <span id="score-mass">0</span>kg | Alt: <span id="score-alt">0</span>m
+                </div>
+            </div>
+
+            <!-- Right Button -->
+            <button id="btn-action-main" class="menu-btn" style="padding: 10px 15px; font-size: 0.8rem; white-space: nowrap;">LAUNCH</button>
+        </div>
+    </div>
+
+    <!-- Instruction Overlay -->
+    <div id="instruction-overlay" class="hidden"></div>
+
+    <!-- Build Tutorial Panel (for all modes) -->
+    <div id="instruction-build-tutorial" class="instruction-panel hidden">
+        <div class="instruction-content">
+            <div class="instruction-main-row">
+                <div class="instruction-arrow-container">
+                    <div class="instruction-arrow pointing-left"></div>
+                </div>
+                <div class="instruction-text">
+                    <h3>Getting Started</h3>
+                    <p>Pick any part from the toolbox and click in the viewport to start your build!</p>
+                </div>
+            </div>
+            <div class="instruction-footer">
+                <label class="custom-check">
+                    <input type="checkbox" class="instruction-checkbox">
+                    <span class="checkmark"></span> Do not show again
+                </label>
+                <button class="instruction-close-btn menu-btn">GOT IT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Altitude Challenge Instructions -->
+    <div id="instruction-altitude" class="instruction-panel instruction-modal hidden">
+        <div class="instruction-content">
+            <div class="instruction-header">
+                <h2>Altitude Challenge</h2>
+            </div>
+            <div class="instruction-body">
+                <p class="instruction-main">Build a vessel and pilot it to the highest altitude possible while still making a safe landing!</p>
+                <div class="instruction-scoring">
+                    <div class="scoring-formula">
+                        <span class="formula-part">ALTITUDE</span>
+                        <span class="formula-operator">x</span>
+                        <span class="formula-part">MASS</span>
+                        <span class="formula-equals">=</span>
+                        <span class="formula-result">SCORE</span>
+                    </div>
+                    <p class="scoring-note">The score is calculated by the <strong>ALTITUDE</strong> achieved <strong>MULTIPLIED</strong> by the <strong>MASS</strong> of the vessel.</p>
+                </div>
+            </div>
+            <div class="instruction-footer">
+                <label class="custom-check">
+                    <input type="checkbox" class="instruction-checkbox">
+                    <span class="checkmark"></span> Do not show again
+                </label>
+                <button class="instruction-close-btn menu-btn">LET'S GO!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Multiplayer Altitude Challenge Instructions -->
+    <div id="instruction-altitude-mp" class="instruction-panel instruction-modal hidden">
+        <div class="instruction-content">
+            <div class="instruction-header">
+                <h2>Multiplayer Altitude Challenge</h2>
+            </div>
+            <div class="instruction-body">
+                <p class="instruction-main">Build a vessel and pilot it to the highest altitude possible while still making a safe landing!</p>
+                <div class="instruction-scoring">
+                    <div class="scoring-formula">
+                        <span class="formula-part">ALTITUDE</span>
+                        <span class="formula-operator">x</span>
+                        <span class="formula-part">MASS</span>
+                        <span class="formula-equals">=</span>
+                        <span class="formula-result">SCORE</span>
+                    </div>
+                    <p class="scoring-note">The score is calculated by the <strong>ALTITUDE</strong> achieved <strong>MULTIPLIED</strong> by the <strong>MASS</strong> of the vessel.</p>
+                </div>
+                <div class="instruction-submode">
+                    <div class="submode-header">
+                        <span class="submode-label">Game Mode:</span>
+                        <span class="mp-mode-name">Standard</span>
+                    </div>
+                    <p class="mp-submode-desc">Build and fly an apparatus to achieve the best score in 3 minutes!</p>
+                </div>
+            </div>
+            <div class="instruction-footer">
+                <label class="custom-check">
+                    <input type="checkbox" class="instruction-checkbox">
+                    <span class="checkmark"></span> Do not show again
+                </label>
+                <button class="instruction-close-btn menu-btn">LET'S GO!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sandbox Instructions -->
+    <div id="instruction-sandbox" class="instruction-panel instruction-modal hidden">
+        <div class="instruction-content">
+            <div class="instruction-header">
+                <h2>Sandbox Mode</h2>
+            </div>
+            <div class="instruction-body">
+                <p class="instruction-main">Welcome to Sandbox! Build and experiment freely with no limits or scoring.</p>
+                <ul class="instruction-features">
+                    <li>Access the Part Editor to modify parts</li>
+                    <li>Save and load your creations</li>
+                    <li>Test flight physics without penalties</li>
+                </ul>
+            </div>
+            <div class="instruction-footer">
+                <label class="custom-check">
+                    <input type="checkbox" class="instruction-checkbox">
+                    <span class="checkmark"></span> Do not show again
+                </label>
+                <button class="instruction-close-btn menu-btn">START BUILDING</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="canvas-container"></div>
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
